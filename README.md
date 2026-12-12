@@ -6,22 +6,26 @@ Charitable Incorporated Organisation (charity number **SC055598**).
 ## Structure
 
 Single-file static site. `index.html` contains the markup, inline CSS and a
-small hash router that serves twelve views from the one document:
+small router that serves twelve views from the one document at clean
+addresses (`/about`, `/founder`, ...). `wrangler.jsonc` sets
+`not_found_handling: "single-page-application"` so Cloudflare returns
+`index.html` for those addresses. Old `#/page` links are redirected to
+`/page` in the browser.
 
-| Route           | View                |
+| Address         | View                |
 | --------------- | ------------------- |
-| `#/`            | Home                |
-| `#/house`       | The House, overview |
-| `#/about`       | About               |
-| `#/executive`   | Executive Committee |
-| `#/trustees`    | Trustees            |
-| `#/advisors`    | Advisors            |
-| `#/ambassadors` | Peace Ambassadors   |
-| `#/founder`     | Founder             |
-| `#/declaration` | The Declaration     |
-| `#/apply`       | Apply to join       |
-| `#/contact`     | Contact             |
-| `#/privacy`     | Privacy             |
+| `/`             | Home                |
+| `/house`        | The House, overview |
+| `/about`        | About               |
+| `/executive`    | Executive Committee |
+| `/trustees`     | Trustees            |
+| `/advisors`     | Advisors            |
+| `/ambassadors`  | Peace Ambassadors   |
+| `/founder`      | Founder             |
+| `/declaration`  | The Declaration     |
+| `/apply`        | Apply to join       |
+| `/contact`      | Contact             |
+| `/privacy`      | Privacy             |
 
 An unknown route falls back to Home. To add a view, add a `<main id="...">`
 block and put the same id in the `pages` array at the foot of `index.html`.

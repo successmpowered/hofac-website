@@ -4,6 +4,8 @@
   "name": "hofac-website",
   "compatibility_date": "2026-08-18",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    // Serve index.html for clean page addresses such as /about.
+    "not_found_handling": "single-page-application"
   }
 }
