@@ -1,43 +1,76 @@
 # HOFAC — The House of All Faiths & Communities
 
-Static website for The House of All Faiths & Communities, a Scottish
-Charitable Incorporated Organisation (charity number **SC055598**).
+Static website for The House of All Faiths & Communities (HOFAC Global) and
+its national chapters. HOFAC United Kingdom is a Scottish Charitable
+Incorporated Organisation (charity number **SC055598**).
 
 ## Structure
 
-Single-file static site. `index.html` contains the markup, inline CSS and a
-small router that serves twelve views from the one document at clean
-addresses (`/about`, `/founder`, ...). `wrangler.jsonc` sets
+Static site with no build step. `index.html` contains the markup, inline
+CSS and a small router that serves every view from the one document at clean
+addresses (`/about`, `/chapters/india`, ...). `wrangler.jsonc` sets
 `not_found_handling: "single-page-application"` so Cloudflare returns
 `index.html` for those addresses. Old `#/page` links are redirected to
 `/page` in the browser.
 
-| Address         | View                |
-| --------------- | ------------------- |
-| `/`             | Home                |
-| `/house`        | The House, overview |
-| `/about`        | About               |
-| `/executive`    | Executive Committee |
-| `/trustees`     | Trustees            |
-| `/advisors`     | Advisors            |
-| `/ambassadors`  | Peace Ambassadors   |
-| `/founder`      | Founder             |
-| `/declaration`  | The Declaration     |
-| `/apply`        | Apply to join       |
-| `/contact`      | Contact             |
-| `/privacy`      | Privacy             |
+hofac.org is the global HOFAC site; each country is a chapter beneath it.
 
-An unknown route falls back to Home. To add a view, add a `<main id="...">`
-block and put the same id in the `pages` array at the foot of `index.html`.
+| Address                   | View                                   |
+| ------------------------- | -------------------------------------- |
+| `/`                       | Home (HOFAC Global)                    |
+| `/about`                  | About                                  |
+| `/founder`                | Founder                                |
+| `/declaration`            | The Declaration                        |
+| `/house`                  | The House, overview                    |
+| `/trustees`               | Global Trustees                        |
+| `/executive`              | Executive Committee                    |
+| `/advisors`               | Advisors                               |
+| `/ambassadors`            | Peace Ambassadors                      |
+| `/chapters`               | All chapters                           |
+| `/chapters/<slug>`        | One chapter (built from the template)  |
+| `/chapters/in-formation`  | Chapters in formation, start a chapter |
+| `/news`                   | News: all sections                     |
+| `/news/announcements`     | Announcements                          |
+| `/news/newsletters`       | Newsletter archive                     |
+| `/news/blog`              | Blog (hidden from menus until a post)  |
+| `/news/<slug>`            | One announcement or blog post          |
+| `/apply`                  | Apply to join                          |
+| `/contact`                | Contact                                |
+| `/privacy`                | Privacy                                |
 
-Images, logos and the Declaration PDF live in `assets/`.
+An unknown address falls back to Home. To add a fixed view, add a
+`<main id="..." class="page">` block and put its id in `simplePages` at the
+foot of `index.html`.
+
+### Content files
+
+Chapters and news are kept out of `index.html`, so they can be updated
+without touching the layout. Each file explains its own fields at the top.
+
+- `content/chapters.js`: one entry per chapter (name, flag, intro, events
+  and photographs, board, registered entity, who is involved), and the list
+  of countries where a chapter is being formed. Every chapter page, the
+  chapter cards, the Chapters menu and the footer list are built from it.
+  **To add a country**: copy an entry, change its details, add its flag to
+  `assets/flags/` and its photographs to `assets/`, then add
+  `https://hofac.org/chapters/<slug>` to `sitemap.xml`.
+- `content/news.js`: newsletters (PDF in `assets/newsletters/`, with an
+  optional link to the online version), announcements and blog posts.
+
+A board member already profiled on the site is reused with
+`{ ref: "id" }`, where `id` is the `data-person` attribute on their profile
+(the Trustees page), so each person is still written once.
+
+Images, logos and the Declaration PDF live in `assets/`; flags in
+`assets/flags/`.
 
 ### Third-party services
 
 - **Google Fonts** serves the typeface.
 - **Tally** hosts the membership application form embedded on the Apply view.
-- The contact form sends nothing itself: it opens the visitor's own email
-  application with a message addressed to info@hofac.org.
+- The contact form and the chapter enquiry form send nothing themselves:
+  each opens the visitor's own email application with a message addressed
+  to info@hofac.org.
 
 These are described on the Privacy view; keep the two in step.
 

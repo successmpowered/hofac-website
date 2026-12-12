@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The House of All Faiths &amp; Communities</title>
-<meta name="description" content="HOFAC is a registered charity working across the United Kingdom, bringing faith, community, civic and cultural leaders together around responsibility, accountability and respect (RAR).">
+<meta name="description" content="HOFAC brings faith, community, civic and cultural leaders together around responsibility, accountability and respect (RAR), working through national chapters in the United States, the United Kingdom, India and beyond.">
 
 <!-- Open Graph: controls how the link previews in WhatsApp, LinkedIn, Slack etc.
      Without these, those apps fall back to the meta description above. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The House of All Faiths &amp; Communities">
 <meta property="og:title" content="The House of All Faiths &amp; Communities">
-<meta property="og:description" content="HOFAC is a registered charity working across the United Kingdom, bringing faith, community, civic and cultural leaders together around responsibility, accountability and respect (RAR).">
+<meta property="og:description" content="HOFAC brings faith, community, civic and cultural leaders together around responsibility, accountability and respect (RAR), working through national chapters in the United States, the United Kingdom, India and beyond.">
 <meta property="og:url" content="https://hofac.org/">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://hofac.org/assets/hofac-og.png">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://hofac.org/assets/hofac-og.png">
 <meta name="twitter:title" content="The House of All Faiths &amp; Communities">
-<meta name="twitter:description" content="HOFAC is a registered charity working across the United Kingdom, bringing faith, community, civic and cultural leaders together around responsibility, accountability and respect (RAR).">
+<meta name="twitter:description" content="HOFAC brings faith, community, civic and cultural leaders together around responsibility, accountability and respect (RAR), working through national chapters in the United States, the United Kingdom, India and beyond.">
 <link rel="canonical" href="https://hofac.org/">
 <link rel="icon" type="image/svg+xml" href="/assets/hofac-ligature-small-use.svg">
 <link rel="icon" type="image/png" sizes="106x132" href="/assets/hofac-ligature-small-use.png">
@@ -661,6 +661,118 @@
   }
   @media(max-width:900px){ .moments{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(200px,42vw,320px);gap:.9rem} }
   @media(max-width:560px){ .moments{grid-auto-rows:62vw;gap:.7rem;margin-top:2.2rem} .moments img{border-radius:16px} .moments .wide{grid-row:span 1} .banner.lead-in{margin-bottom:2.4rem} }
+  /* ---------- global: chapters, news, social links ---------- */
+  .trio.four{grid-template-columns:repeat(4,1fr)}
+  .mandate-list{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1.6rem}
+  .mandate-list li{font-size:1.15rem}
+  .objectives-home{margin-top:3.2rem}
+  .head-split + .people-grid,.head-split + .news-list,.head-split + .chapter-cards{margin-top:3.2rem}
+
+  .flag{display:block;width:auto;border-radius:5px;box-shadow:0 0 0 1px rgba(0,33,105,.12)}
+  .chapter-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.2rem;align-items:stretch}
+  a.chapter-card{display:flex;flex-direction:column;align-items:flex-start;gap:.9rem;text-decoration:none;color:inherit;
+       background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.7rem 1.6rem 1.8rem;
+       transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+  a.chapter-card:hover,a.chapter-card:focus-visible{border-color:var(--blue);box-shadow:0 10px 28px rgba(0,33,105,.09);transform:translateY(-2px)}
+  .chapter-card .flag{height:42px;margin-bottom:.4rem}
+  .chapter-card h3{font-size:1.35rem;font-weight:400;letter-spacing:-.02em;line-height:1.2;margin:0;padding-right:1.4rem;position:relative;align-self:stretch}
+  .chapter-card h3::after{content:"\2197";position:absolute;right:0;top:0;font-size:.95rem;color:var(--muted)}
+  .chapter-card p{font-size:.92rem;font-weight:300;color:var(--body);line-height:1.55;margin:0}
+  .chapter-card.is-forming{background:#F6F7FA;border-style:dashed}
+  .chapter-card .flags-row{display:flex;gap:.5rem;font-size:.8rem;color:var(--muted);min-height:42px;align-items:center;margin-bottom:.4rem}
+
+  .chapter-hero .flag{height:clamp(52px,6vw,72px);margin-bottom:1.8rem}
+  .chapter-hero .tag{display:flex}
+  .event-place{font-weight:500;color:var(--blue);margin-bottom:.9rem}
+  .pending{color:var(--muted);font-style:italic}
+  .entity{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);border-top:1px solid var(--line);margin:0}
+  .entity dt,.entity dd{padding:1rem 0;border-bottom:1px solid var(--line);margin:0}
+  .entity dt{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-right:1.5rem;padding-top:1.2rem}
+  .entity dd{color:var(--ink)}
+  .involved{list-style:none;margin-top:1.6rem}
+  .involved li{position:relative;padding-left:1.4rem;color:var(--body);margin-top:.5rem}
+  .involved li::before{content:"";position:absolute;left:0;top:.68em;width:.55rem;height:.34rem;border-radius:.2rem;background:var(--yellow)}
+  .involved a,.entity a{color:var(--blue)}
+  .chapter-others{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .chapter-others a{display:inline-flex;align-items:center;gap:.6rem;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+       text-decoration:none;color:var(--blue);font-size:.9rem;transition:border-color .18s}
+  .chapter-others a:hover{border-color:var(--blue)}
+  .chapter-others .flag{height:16px;border-radius:2px}
+
+  .forming-list{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+  .forming-list li{border:1px dashed rgba(0,33,105,.28);border-radius:var(--r);padding:1.5rem 1.6rem;background:#F6F7FA}
+  .forming-list .fl-name{display:block;font-size:1.35rem;font-weight:300;letter-spacing:-.02em;color:var(--blue);line-height:1.2}
+  .forming-list .fl-status{display:inline-flex;align-items:center;gap:.5rem;font-size:.7rem;font-weight:500;letter-spacing:.08em;
+       text-transform:uppercase;color:var(--muted);margin-top:.7rem}
+  .forming-list .fl-status::before{content:"";width:.6rem;height:.6rem;border-radius:50%;border:2px solid var(--yellow)}
+  .forming-list .fl-note{display:block;font-size:.92rem;font-weight:300;color:var(--body);margin-top:.6rem}
+  section[id]{scroll-margin-top:6rem}
+  form.boxed{max-width:none;padding:2.2rem;border:1px solid var(--line);border-radius:28px}
+
+  .news-tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.8rem}
+  .news-tabs a{padding:.45rem 1.05rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--blue);font-size:.88rem;
+       transition:border-color .18s}
+  .news-tabs a:hover{border-color:var(--blue)}
+  .news-tabs a[aria-current="page"]{background:var(--blue);border-color:var(--blue);color:#fff}
+  .news-group + .news-group{margin-top:4.5rem}
+  .news-group h2{font-size:clamp(1.7rem,3vw,2.5rem)}
+  .news-group > .prose{margin-bottom:1.6rem}
+  .news-list{border-top:1px solid var(--line)}
+  .news-item{display:grid;grid-template-columns:11rem minmax(0,1fr) auto;gap:.6rem 2rem;padding:1.7rem 0;border-bottom:1px solid var(--line);align-items:start}
+  .news-meta{display:flex;flex-direction:column;gap:.35rem}
+  .news-meta .kind{display:inline-flex;align-items:center;gap:.5rem;font-size:.68rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+  .news-meta .kind::before{content:"";width:.7rem;height:.42rem;border-radius:.2rem;background:var(--yellow)}
+  .news-meta time{font-size:.88rem;color:var(--muted)}
+  .news-item h3{font-size:clamp(1.15rem,1.8vw,1.4rem);font-weight:400;letter-spacing:-.02em;line-height:1.25}
+  .news-item h3 a{text-decoration:none}
+  .news-item h3 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .news-item p{font-size:.95rem;color:var(--body);font-weight:300;line-height:1.55;margin-top:.45rem}
+  .news-actions{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-end}
+  .pill{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .9rem;border:1px solid var(--line);border-radius:var(--r-sm);
+       text-decoration:none;color:var(--blue);font-size:.85rem;font-weight:500;white-space:nowrap;transition:border-color .18s,background .18s,color .18s}
+  .pill:hover{border-color:var(--blue);background:var(--blue);color:#fff}
+  .empty-note{padding:1.7rem 0;border-bottom:1px solid var(--line);color:var(--muted);font-style:italic}
+
+  .post-hero h1{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+  .post-hero .post-date{color:var(--muted);margin-top:1.2rem}
+  .post-image{margin-bottom:3rem}
+  .post-body{max-width:var(--textw);color:var(--body);font-size:1.05rem;line-height:1.75}
+  .post-body p+p{margin-top:1.1em}
+  .post-body a{color:var(--blue)}
+  .post-back{margin-top:3rem}
+
+  .socials{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.6rem}
+  .social{display:inline-flex;align-items:center;gap:.6rem;padding:.55rem 1rem;border:1px solid var(--line);border-radius:var(--r-sm);
+       text-decoration:none;color:var(--blue);font-size:.88rem;transition:border-color .18s}
+  .social:hover{border-color:var(--blue)}
+  .social svg{width:18px;height:18px;fill:var(--blue)}
+  .social b{font-weight:500}
+  .foot-social{display:flex;gap:.6rem;margin-top:1.6rem}
+  .foot-social a{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgba(255,255,255,.3);border-radius:50%;color:#fff;transition:background .18s,border-color .18s}
+  .foot-social a:hover{background:rgba(255,255,255,.12);border-color:#fff}
+  .foot-social svg{width:18px;height:18px;fill:currentColor}
+  .person-card .pic .initials{display:grid;place-items:center;width:100%;height:100%;font-size:clamp(2rem,4vw,3rem);font-weight:300;color:var(--blue);letter-spacing:-.02em}
+
+  @media(max-width:1000px){
+    .forming-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .foot-nav{grid-template-columns:repeat(2,1fr);justify-content:stretch;gap:2.2rem 1.6rem}
+  }
+  @media(max-width:820px){
+    .trio.four{grid-template-columns:repeat(2,1fr);row-gap:1.4rem}
+    .news-item{grid-template-columns:minmax(0,1fr)}
+    .news-actions{justify-content:flex-start}
+  }
+  @media(max-width:560px){
+    .chapter-cards,.forming-list{grid-template-columns:1fr;gap:1rem}
+    .entity{grid-template-columns:1fr}
+    .entity dt{border-bottom:0;padding:1rem 0 0}
+    .entity dd{padding-top:.25rem}
+    form.boxed{padding:1.4rem}
+    .socials{justify-content:flex-start}
+    .news-group + .news-group{margin-top:3rem}
+    .head-split + .people-grid,.head-split + .news-list,.head-split + .chapter-cards{margin-top:2.2rem}
+    .chapter-card p,.news-item p,.post-body p,.involved li,.forming-list .fl-note{font-size:1.06rem;font-weight:400;color:#33333A}
+  }
 </style>
 </head>
 <body>
@@ -668,33 +780,52 @@
   <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
   <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.885 3.488"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm5.3-4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></symbol>
 </defs></svg>
 
 <header>
   <div class="nav">
-    <a href="/" class="brand" data-nav aria-label="The House of All Faiths and Communities, home">
+    <a href="/" class="brand" aria-label="The House of All Faiths and Communities, home">
       <img src="/assets/hofac-main-colour.svg" alt="The House of All Faiths &amp; Communities" width="910" height="408">
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Menu">
       <span class="bars" aria-hidden="true"></span>
     </button>
     <nav class="menu" id="main-menu" aria-label="Main">
-      <a href="/" data-nav data-page-link="home">Home</a>
+      <a href="/">Home</a>
       <div class="has-sub">
-        <button class="sub-toggle" aria-expanded="false" aria-controls="house-sub">The House<span class="caret" aria-hidden="true"></span></button>
-        <div class="sub" id="house-sub">
-          <a href="/house" data-nav data-page-link="house">Overview</a>
-          <a href="/about" data-nav data-page-link="about">About</a>
-          <a href="/executive" data-nav data-page-link="executive">Executive Committee</a>
-          <a href="/trustees" data-nav data-page-link="trustees">Trustees</a>
-          <a href="/advisors" data-nav data-page-link="advisors">Advisors</a>
-          <a href="/ambassadors" data-nav data-page-link="ambassadors">Peace Ambassadors</a>
+        <button class="sub-toggle" aria-expanded="false" aria-controls="about-sub">About<span class="caret" aria-hidden="true"></span></button>
+        <div class="sub" id="about-sub">
+          <a href="/about">About HOFAC</a>
+          <a href="/founder">Founder</a>
+          <a href="/declaration">Declaration</a>
+          <a href="/house">The House</a>
+          <a href="/trustees">Global Trustees</a>
+          <a href="/executive">Executive Committee</a>
+          <a href="/advisors">Advisors</a>
+          <a href="/ambassadors">Peace Ambassadors</a>
         </div>
       </div>
-      <a href="/founder" data-nav data-page-link="founder">Founder</a>
-      <a href="/declaration" data-nav data-page-link="declaration">Declaration</a>
-      <a href="/apply" data-nav data-page-link="apply">Apply</a>
-      <a href="/contact" data-nav data-page-link="contact">Contact</a>
+      <div class="has-sub" data-section="chapters">
+        <button class="sub-toggle" aria-expanded="false" aria-controls="chapters-sub">Chapters<span class="caret" aria-hidden="true"></span></button>
+        <div class="sub" id="chapters-sub">
+          <!-- one link per chapter is added here from content/chapters.js -->
+          <a href="/chapters/in-formation" class="sub-extra">Chapters in formation</a>
+          <a href="/chapters">All chapters</a>
+        </div>
+      </div>
+      <div class="has-sub" data-section="news">
+        <button class="sub-toggle" aria-expanded="false" aria-controls="news-sub">News<span class="caret" aria-hidden="true"></span></button>
+        <div class="sub" id="news-sub">
+          <a href="/news">All news</a>
+          <a href="/news/announcements">Announcements</a>
+          <a href="/news/newsletters">Newsletters</a>
+          <a href="/news/blog" data-needs="blog">Blog</a>
+        </div>
+      </div>
+      <a href="/apply">Apply</a>
+      <a href="/contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -707,10 +838,10 @@
       <img class="bg" src="/assets/hofac-launch-nave-speaker.jpg" alt="A speaker addressing guests in the panelled nave of St Ethelburga&rsquo;s" width="2000" height="1333" fetchpriority="high">
       <div class="hero-inner">
         <div>
-          <p class="hero-title">The House of All Faiths &amp; Communities</p>
+          <p class="hero-title">HOFAC Global</p>
           <h1>A common inheritance,<br>a <em>shared</em> responsibility.</h1>
         </div>
-        <a class="btn" href="/apply" data-nav>Apply to join</a>
+        <a class="btn" href="/apply">Apply to join</a>
       </div>
     </div>
   </section>
@@ -727,8 +858,8 @@
           <li><span class="n" aria-hidden="true">02.</span>Accountability</li>
           <li><span class="n" aria-hidden="true">03.</span>Respect</li>
         </ol>
-        <p class="statement" style="margin-top:3.5rem">The House of All Faiths &amp; Communities is a non-partisan body bringing together faith, community, civic and cultural leaders from across the United Kingdom. We unite around three principles: <em>responsibility</em>, <em>accountability</em> and <em>respect</em> (RAR), to stand against fear and discrimination, strengthen the bonds between communities, preserve the cultures and traditions we inherit, and hold ourselves publicly accountable for the commitments we make and the actions we take.</p>
-        <a class="btn" href="/about" data-nav>About HOFAC</a>
+        <p class="statement" style="margin-top:3.5rem">The House of All Faiths &amp; Communities is a non-partisan body bringing together faith, community, civic and cultural leaders. It began in the United Kingdom and now works through national chapters, each set up in its own country. We unite around three principles: <em>responsibility</em>, <em>accountability</em> and <em>respect</em> (RAR), to stand against fear and discrimination, strengthen the bonds between communities, preserve the cultures and traditions we inherit, and hold ourselves publicly accountable for the commitments we make and the actions we take.</p>
+        <a class="btn" href="/about">About HOFAC</a>
       </div>
     </div>
   </section>
@@ -743,7 +874,7 @@
         <div class="prose">
           <p class="lede-line">We must speak when the public cannot. This is why HOFAC was formed.</p>
           <p>HOFAC is a house of faith, community, cultural and civic leadership, working towards peace, harmony and responsible coexistence. It is aligned with no single religion, party or community, and asks no one to set aside what they believe.</p>
-          <p>Britain's cultural inheritance is not held by any one community. It is carried by all of them, and it is preserved when they take responsibility for it together. HOFAC exists to make that responsibility visible.</p>
+          <p>A nation's cultural inheritance is not held by any one community. It is carried by all of them, and it is preserved when they take responsibility for it together. HOFAC exists to make that responsibility visible.</p>
         </div>
       </div>
       <div class="photo-row four">
@@ -774,96 +905,26 @@
     </div>
   </section>
 
-  <section class="launch">
+  <section>
     <div class="wrap">
       <div class="head-split">
         <div>
-          <p class="tag">Sunday 1 November 2026</p>
-          <h2>The launch of <em>the House</em></h2>
+          <p class="tag">Our chapters</p>
+          <h2>One House, <em>many nations</em></h2>
         </div>
         <div class="prose">
-          <p>HOFAC was launched at St Ethelburga&rsquo;s Centre for Reconciliation and Peace in London, at an afternoon titled <em>Need of the Hour: The Leaders&rsquo; Responsibility</em>. Faith communities from across the United Kingdom were joined by peace ambassadors, diplomats and guests from New York, Belgium and Serbia, with around 200 more taking part online.</p>
-          <a class="btn" href="https://www.youtube.com/watch?v=TZ5xHyAOIpk" target="_blank" rel="noopener">Watch the launch on YouTube</a>
+          <p>HOFAC works through national chapters. Each is set up under the law of its own country, and every one of them shares the same principles and the same Declaration.</p>
+          <a class="btn" href="/chapters">All chapters</a>
         </div>
       </div>
-      <figure class="launch-lead">
-        <img src="/assets/hofac-launch-guests.jpg" alt="Eight people standing side by side in the nave, smiling" width="933" height="622" loading="lazy">
-        <figcaption>Among those who took part, St Ethelburga&rsquo;s, London.</figcaption>
-      </figure>
-      <div class="launch-grid">
-        <figure>
-          <img src="/assets/hofac-launch-tent-5.jpg" alt="Two guests in conversation inside the Bedouin tent" width="1066" height="1600" loading="lazy" style="object-position:center 30%">
-          <figcaption>Conversation in the Bedouin tent before the programme.</figcaption>
-        </figure>
-        <figure>
-          <img src="/assets/hofac-launch-listening.jpg" alt="Guests seated in the audience, listening" width="1066" height="1600" loading="lazy" style="object-position:center 35%">
-          <figcaption>Guests listening during the programme.</figcaption>
-        </figure>
-        <figure>
-          <img src="/assets/hofac-launch-address.jpg" alt="A speaker reading from a printed page into a microphone" width="1600" height="1066" loading="lazy">
-          <figcaption>One of the afternoon&rsquo;s addresses.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec-tight">
-    <div class="wrap">
-      <div class="head-split">
-        <div>
-          <p class="tag">At St Ethelburga&rsquo;s</p>
-          <h2>Faces of <em>the evening</em></h2>
-        </div>
-        <div class="prose">
-          <p>Guests from many traditions, in conversation before the programme and listening together once it began.</p>
-        </div>
-      </div>
-      <div class="moments">
-        <img class="wide" src="/assets/hofac-launch-moment-01.jpg" alt="A speaker in a tweed jacket holding a microphone" width="1400" height="933" loading="lazy">
-        <img src="/assets/hofac-launch-moment-02.jpg" alt="A guest in a saffron scarf looking up as he listens" width="933" height="1400" loading="lazy">
-        <img src="/assets/hofac-launch-moment-03.jpg" alt="A guest with a grey beard and glasses smiling as he listens" width="933" height="1400" loading="lazy">
-        <img src="/assets/hofac-launch-moment-04.jpg" alt="A guest seated in the audience, listening closely" width="933" height="1400" loading="lazy">
-        <img src="/assets/hofac-launch-moment-05.jpg" alt="A guest in a cream cardigan smiling in the audience" width="933" height="1400" loading="lazy">
-        <img class="wide" src="/assets/hofac-launch-moment-06.jpg" alt="Guests arriving through the garden doorway at St Ethelburga&rsquo;s" width="1400" height="933" loading="lazy">
-        <img class="wide" src="/assets/hofac-launch-moment-07.jpg" alt="Guests gathered in conversation in the Bedouin tent" width="1400" height="933" loading="lazy">
-        <img src="/assets/hofac-launch-moment-08.jpg" alt="A guest in the audience listening to the speakers" width="933" height="1400" loading="lazy">
-        <img src="/assets/hofac-launch-moment-09.jpg" alt="A guest in a camel coat listening to the programme" width="933" height="1400" loading="lazy">
-      </div>
-    </div>
-  </section>
-
-  <section class="vision">
-    <div class="wrap split">
-      <div>
-        <h2>Our vision</h2>
-        <div class="prose">
-          <p>A world in which people live without fear of discrimination or violence; where faiths, cultures and communities coexist with dignity; where the cultural inheritance of nations is protected; and where those who lead accept responsibility not only for their own communities, but for the wellbeing of society as a whole.</p>
-        </div>
-        <p class="pull">Diversity in unity. Humanity with responsibility.</p>
-        <div class="prose" style="margin-top:2.2rem">
-          <p>HOFAC begins in the United Kingdom. The vision is not limited to it.</p>
-        </div>
-      </div>
-      <div class="vision-photo">
-        <img src="/assets/hofac-launch-audience.jpg" alt="Guests seated in the audience at the launch, listening" width="1600" height="1066" loading="lazy">
-      </div>
-    </div>
-  </section>
-
-  <section class="center">
-    <div class="wrap">
-      <p class="tag">Signed by our founder and trustees</p>
-      <h2>The HOFAC Declaration</h2>
-      <p class="pull">We are HOFAC. We are responsible faith leaders without hierarchies.</p>
-      <div class="prose" style="margin-top:2rem">
-        <p>Our founding statement sets out what HOFAC stands for and what those who lead communities owe to one another.</p>
-      </div>
-      <a class="btn" href="/declaration" data-nav>Read the Declaration</a>
+      <!-- built from content/chapters.js -->
+      <div class="chapter-cards" id="home-chapters"></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
+      <div class="center"><p class="tag">Core principles</p></div>
       <h2 class="center">The principles that <em>hold us</em></h2>
       <div class="glass-panel">
         <img class="bg" src="/assets/hofac-launch-nave.jpg" alt="The stained-glass window and panelled nave of St Ethelburga&rsquo;s during the launch" width="1599" height="2400" loading="lazy">
@@ -888,6 +949,99 @@
 
   <section class="center">
     <div class="wrap">
+      <p class="tag">Signed by our founder and trustees</p>
+      <h2>The HOFAC Declaration</h2>
+      <p class="pull">We are HOFAC. We are responsible faith leaders without hierarchies.</p>
+      <div class="prose" style="margin-top:2rem">
+        <p>Our founding statement sets out what HOFAC stands for and what those who lead communities owe to one another.</p>
+      </div>
+      <a class="btn" href="/declaration">Read the Declaration</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head-split">
+        <div>
+          <p class="tag">Charitable objectives</p>
+          <h2>What HOFAC <em>exists to do</em></h2>
+        </div>
+        <div class="prose">
+          <p>HOFAC has two charitable objectives. Their full wording, as registered with the Scottish Charity Regulator, is on the About page.</p>
+          <a class="btn" href="/about">Read the objectives in full</a>
+        </div>
+      </div>
+      <div class="routes objectives-home">
+        <div class="route">
+          <h3>Harmony, equality and mutual respect</h3>
+          <p>To promote religious and racial harmony, equality, inclusion and mutual respect among people of different faiths, beliefs and communities, and to support peaceful coexistence and community cohesion: through dialogue between faith and community leaders, education and public awareness, guidance and research, and inclusive participation in civic and cultural life.</p>
+        </div>
+        <div class="route">
+          <h3>Arts, culture and heritage</h3>
+          <p>To advance the understanding, appreciation, preservation and responsible stewardship of cultural heritage and traditions, and of the shared civic values that underpin harmonious community life: through education, public programmes, events and partnerships, research and publications.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head-split">
+        <div>
+          <p class="tag">HOFAC Global</p>
+          <h2>The global <em>mandate</em></h2>
+        </div>
+        <div class="prose">
+          <!-- interim wording, to be replaced with the agreed global mandate text -->
+          <p>The global team keeps every chapter aligned on its objectives, its governance, its brand and its standards, so that HOFAC means the same thing in every country where it works.</p>
+        </div>
+      </div>
+      <ol class="trio four mandate-list" aria-label="What the global team keeps aligned">
+        <li><span class="n" aria-hidden="true">01.</span>Objectives</li>
+        <li><span class="n" aria-hidden="true">02.</span>Governance</li>
+        <li><span class="n" aria-hidden="true">03.</span>Brand</li>
+        <li><span class="n" aria-hidden="true">04.</span>Standards</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head-split">
+        <div>
+          <p class="tag">Governance</p>
+          <h2>Global <em>Trustees</em></h2>
+        </div>
+        <div class="prose">
+          <p>The Global Trustees are responsible for HOFAC worldwide.</p>
+          <a class="btn" href="/trustees">Meet the trustees</a>
+        </div>
+      </div>
+      <!-- copies of the profiles on the Trustees page, by their data-person id -->
+      <div class="roster" data-refs="christopher-greenwood swami-suryananda michael-draper"></div>
+    </div>
+  </section>
+
+  <section class="vision">
+    <div class="wrap split">
+      <div>
+        <h2>Our vision</h2>
+        <div class="prose">
+          <p>A world in which people live without fear of discrimination or violence; where faiths, cultures and communities coexist with dignity; where the cultural inheritance of nations is protected; and where those who lead accept responsibility not only for their own communities, but for the wellbeing of society as a whole.</p>
+        </div>
+        <p class="pull">Diversity in unity. Humanity with responsibility.</p>
+        <div class="prose" style="margin-top:2.2rem">
+          <p>HOFAC began in the United Kingdom. The vision was never limited to it, and it now works through <a href="/chapters">national chapters</a>.</p>
+        </div>
+      </div>
+      <div class="vision-photo">
+        <img src="/assets/hofac-launch-audience.jpg" alt="Guests seated in the audience at the launch, listening" width="1600" height="1066" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="center">
+    <div class="wrap">
       <h2>Neutrality is <em>our strength</em></h2>
       <div class="prose">
         <p>HOFAC does not exist to advance one religion, political ideology, community or faction over another.</p>
@@ -905,39 +1059,23 @@
   </section>
 
   <section>
-    <div class="wrap split">
-      <div>
-        <h2>Preserving what we hold <em>in common</em></h2>
-        <div class="prose">
-          <p>The cultures, traditions, languages and histories of these islands are an inheritance in trust. So are the traditions that communities have brought with them and made part of British life.</p>
-          <p>HOFAC works to preserve both. We support the communities of the four nations of the United Kingdom in sustaining their own heritage, and we work to ensure that inheritance is understood, valued and passed on, together with the shared civic values that make harmonious community life possible: democracy, the rule of law, individual liberty, and mutual respect and tolerance of different faiths and beliefs.</p>
-          <p>Preservation is not nostalgia. A culture is kept alive by the people who practise it, teach it and carry it forward. Our work is to help communities do exactly that, and to do it in respect of one another.</p>
-        </div>
-      </div>
-      <div class="mark-panel">
-        <img src="/assets/hofac-ligature-colour.svg" alt="The Ligature of Faiths: the crown, the linked chain and the eternal knot" width="763" height="947">
-      </div>
-    </div>
-  </section>
-
-  <section>
     <div class="wrap">
       <p class="tag">Apply</p>
       <h2>How an organisation takes part</h2>
       <div class="rows">
-        <a class="row" href="/apply" data-nav>
+        <a class="row" href="/apply">
           <span class="chip">01</span>
           <h3>Endorse the Declaration</h3>
           <p>An organisation endorses the HOFAC Declaration and nominates a senior representative to speak for it.</p>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="row" href="/apply" data-nav>
+        <a class="row" href="/apply">
           <span class="chip">02</span>
           <h3>Make a commitment</h3>
           <p>It commits to at least one concrete action each year: community service, education, heritage, youth engagement, interfaith cooperation or addressing prejudice.</p>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="row" href="/apply" data-nav>
+        <a class="row" href="/apply">
           <span class="chip">03</span>
           <h3>Account for it</h3>
           <p>It gives a short annual account of what it delivered. We publish these together in an annual Action and Impact Report.</p>
@@ -945,7 +1083,24 @@
         </a>
       </div>
       <p class="coalition">A working coalition, not a list of names.</p>
-      <a class="btn" href="/apply" data-nav>Apply to join</a>
+      <a class="btn" href="/apply">Apply to join</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head-split">
+        <div>
+          <p class="tag">News</p>
+          <h2>Latest <em>from HOFAC</em></h2>
+        </div>
+        <div class="prose">
+          <p>Announcements, newsletters and writing from HOFAC and its chapters.</p>
+          <a class="btn" href="/news">All news</a>
+        </div>
+      </div>
+      <!-- the three most recent items from content/news.js -->
+      <div class="news-list" id="home-news"></div>
     </div>
   </section>
 
@@ -957,6 +1112,10 @@
         <p>We are speaking with faith leaders, community organisations, parliamentarians and civic bodies. If your organisation would like to take part, or if you would like to know more, we would be glad to hear from you.</p>
       </div>
       <a class="btn email" href="mailto:info@hofac.org">info@hofac.org</a>
+      <div class="socials" aria-label="HOFAC on social media">
+        <a class="social" href="https://www.instagram.com/hofac.global/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"></use></svg><span>Instagram <b>@hofac.global</b></span></a>
+        <a class="social" href="https://www.youtube.com/@HOFACGLOBAL" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-youtube"></use></svg><span>YouTube <b>@HOFACGLOBAL</b></span></a>
+      </div>
     </div>
   </section>
 </main>
@@ -970,8 +1129,8 @@
         <h1>About HOFAC</h1>
       </div>
       <div class="page-lede">
-        <p>The House of All Faiths &amp; Communities was registered in August 2026 as a Scottish Charitable Incorporated Organisation, charity number SC055598.</p>
-        <p>HOFAC works across the whole of the United Kingdom. Our charitable registration is currently held in Scotland, and we will extend our registration elsewhere in the UK as our work develops.</p>
+        <p>The House of All Faiths &amp; Communities began in the United Kingdom, where it was registered in August 2026 as a Scottish Charitable Incorporated Organisation, charity number SC055598.</p>
+        <p>HOFAC now works through national chapters, each set up under the law of its own country. The details of each are on <a href="/chapters">its chapter page</a>.</p>
       </div>
     </div>
   </section>
@@ -989,7 +1148,7 @@
   <section class="sec-tight">
     <div class="wrap head-split">
       <div>
-        <h2>Our purposes</h2>
+        <h2>Charitable objectives</h2>
       </div>
       <div class="prose">
         <p class="objects-note">The following is the wording of HOFAC's charitable objects as they appear on the Scottish Charity Register.</p>
@@ -1045,7 +1204,7 @@
         <h2>Governance</h2>
       </div>
       <div class="prose">
-        <p>HOFAC is governed by its board of trustees under Scottish charity law and is accountable to the Office of the Scottish Charity Regulator. Its entry on the Scottish Charity Register can be viewed <a href="https://www.oscr.org.uk/about-charities/search-the-register/charity-details?number=SC055598" target="_blank" rel="noopener">at the OSCR website</a>. The trustees are listed <a href="/trustees" data-nav>here</a>.</p>
+        <p>HOFAC worldwide is overseen by its <a href="/trustees">Global Trustees</a>. Each chapter is governed under the law of its own country. HOFAC United Kingdom is governed by its board of trustees under Scottish charity law and is accountable to the Office of the Scottish Charity Regulator; its entry on the Scottish Charity Register can be viewed <a href="https://www.oscr.org.uk/about-charities/search-the-register/charity-details?number=SC055598" target="_blank" rel="noopener">at the OSCR website</a>. The registered details of every chapter are on <a href="/chapters">its chapter page</a>.</p>
       </div>
     </div>
   </section>
@@ -1084,7 +1243,7 @@
       </div>
       <div class="prose">
         <p>HOFAC arose from Mohanji's vision of a platform through which leaders and communities could work together for harmony, responsible coexistence, the preservation of culture, and a kinder society. He asked that the work begin in Britain, and that it be open to everyone willing to take responsibility for the society they share.</p>
-        <a class="btn" href="/declaration" data-nav>Read the Declaration</a>
+        <a class="btn" href="/declaration">Read the Declaration</a>
       </div>
     </div>
   </section>
@@ -1176,7 +1335,7 @@
       </div>
       <div class="page-lede">
         <p class="lede">The House is made up of those who lead and represent communities, and of those who lend it their counsel and their standing.</p>
-        <p>HOFAC is governed by its board of trustees under Scottish charity law. Advisors, ambassadors and members take no part in that governance. Their standing within the House is a matter of contribution and commitment.</p>
+        <p>HOFAC is governed by its trustees. Advisors, ambassadors and members take no part in that governance. Their standing within the House is a matter of contribution and commitment.</p>
       </div>
     </div>
   </section>
@@ -1184,25 +1343,25 @@
     <div class="wrap">
       <img class="banner" src="/assets/hofac-launch-tent-3.jpg" alt="Three guests talking beside a stained-glass window in the Bedouin tent" width="2000" height="1333" style="object-position:center 35%">
       <div class="rows">
-        <a class="row" href="/executive" data-nav>
+        <a class="row" href="/executive">
           <span class="chip">01</span>
           <h3>Executive Committee</h3>
           <p>Those who lead the practical work of the House.</p>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="row" href="/trustees" data-nav>
+        <a class="row" href="/trustees">
           <span class="chip">02</span>
-          <h3>Trustees</h3>
-          <p>The board responsible for the governance of the charity.</p>
+          <h3>Global Trustees</h3>
+          <p>The board responsible for HOFAC worldwide.</p>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="row" href="/advisors" data-nav>
+        <a class="row" href="/advisors">
           <span class="chip">03</span>
           <h3>Advisors</h3>
           <p>Senior figures from faith, cultural and civic life who lend their counsel.</p>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="row" href="/ambassadors" data-nav>
+        <a class="row" href="/ambassadors">
           <span class="chip">04</span>
           <h3>Peace Ambassadors</h3>
           <p>Figures of standing in diplomacy who represent the House in the wider world.</p>
@@ -1331,17 +1490,18 @@
     <div class="wrap head-split">
       <div>
         <p class="tag">The House</p>
-        <h1>HOFAC Trustees</h1>
+        <h1>HOFAC Global Trustees</h1>
       </div>
       <div class="page-lede">
-        <p class="lede">HOFAC is governed by its board of trustees under Scottish charity law, and is accountable to the Office of the Scottish Charity Regulator.</p>
+        <p class="lede">The Global Trustees are responsible for HOFAC worldwide.</p>
+        <p>They are also the board of trustees of <a href="/chapters/united-kingdom">HOFAC United Kingdom</a>, governed under Scottish charity law and accountable to the Office of the Scottish Charity Regulator.</p>
       </div>
     </div>
   </section>
   <section>
     <div class="wrap">
       <div class="roster">
-      <div class="profile">
+      <div class="profile" data-person="christopher-greenwood">
         <div class="shot"><img src="/assets/hofac-christopher-greenwood.jpg" alt="Christopher Greenwood" width="700" height="700"></div>
         <div>
           <p class="name">Christopher Greenwood</p>
@@ -1354,7 +1514,7 @@
         </div>
       </div>
 
-      <div class="profile">
+      <div class="profile" data-person="swami-suryananda">
         <div class="shot"><img src="/assets/hofac-swami-suryananda.jpg" alt="Swami Suryananda" width="467" height="467"></div>
         <div>
           <p class="name">Swami Suryananda</p>
@@ -1367,7 +1527,7 @@
         </div>
       </div>
 
-      <div class="profile">
+      <div class="profile" data-person="michael-draper">
         <div class="shot"><img src="/assets/hofac-michael-draper.jpg" alt="Judge Professor Michael Draper" width="500" height="500"></div>
         <div>
           <p class="name">Judge Professor Michael Draper</p>
@@ -1646,6 +1806,14 @@
             <span class="ic"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg></span>
             <span class="dl-text"><span class="dl-label">WhatsApp</span><span class="dl-value">Start a chat</span></span>
           </a>
+          <a class="direct-link" href="https://www.instagram.com/hofac.global/" target="_blank" rel="noopener">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-instagram"></use></svg></span>
+            <span class="dl-text"><span class="dl-label">Instagram</span><span class="dl-value">@hofac.global</span></span>
+          </a>
+          <a class="direct-link" href="https://www.youtube.com/@HOFACGLOBAL" target="_blank" rel="noopener">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-youtube"></use></svg></span>
+            <span class="dl-text"><span class="dl-label">YouTube</span><span class="dl-value">@HOFACGLOBAL</span></span>
+          </a>
         </div>
       </div>
       <form id="contact-form" novalidate>
@@ -1658,6 +1826,7 @@
         <div class="field"><label for="f-about">I am getting in touch about</label>
           <select id="f-about" name="about">
             <option value="participation">Participation in HOFAC</option>
+            <option value="chapter">Starting a chapter in my country</option>
             <option value="press">Press and media</option>
             <option value="other">Something else</option>
           </select></div>
@@ -1671,6 +1840,131 @@
   </section>
 </main>
 
+<!-- ======================= CHAPTERS ======================= -->
+<main id="chapters" class="page">
+  <section class="page-hero">
+    <div class="wrap head-split">
+      <div>
+        <p class="tag">HOFAC Global</p>
+        <h1>Chapters</h1>
+      </div>
+      <div class="page-lede">
+        <p class="lede">HOFAC works through national chapters, each set up under the law of its own country.</p>
+        <p>Every chapter shares the same principles and the same Declaration, and the global team keeps all of them aligned on objectives, governance, brand and standards.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <!-- built from content/chapters.js -->
+      <div class="chapter-cards" id="chapter-cards"></div>
+    </div>
+  </section>
+  <section class="sec-tight">
+    <div class="wrap head-split">
+      <div>
+        <h2>Chapters in formation</h2>
+      </div>
+      <div class="prose">
+        <p id="forming-summary">Chapters are being formed in further countries.</p>
+        <a class="btn" href="/chapters/in-formation">Chapters in formation</a>
+      </div>
+    </div>
+  </section>
+  <section class="sec-tight">
+    <div class="wrap head-split">
+      <div>
+        <h2>Start a chapter <em>in your country</em></h2>
+      </div>
+      <div class="prose">
+        <p>If you would like to help establish HOFAC where you live, we would be glad to hear from you.</p>
+        <a class="btn" href="/chapters/in-formation#start">Start a chapter</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= CHAPTERS IN FORMATION ======================= -->
+<main id="forming" class="page">
+  <section class="page-hero">
+    <div class="wrap head-split">
+      <div>
+        <p class="tag">Chapters</p>
+        <h1>Chapters in formation</h1>
+      </div>
+      <div class="page-lede">
+        <p class="lede">HOFAC chapters are being formed in the countries below.</p>
+        <p>Each will have its own page here once it is established.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <!-- the list is kept in content/chapters.js (HOFAC_FORMING) -->
+      <ul class="forming-list" id="forming-list"></ul>
+    </div>
+  </section>
+  <section class="sec-tight" id="start">
+    <div class="wrap head-split">
+      <div>
+        <h2>Start a chapter <em>in your country</em></h2>
+      </div>
+      <div>
+        <div class="prose">
+          <p>If you would like to help establish HOFAC in your country, tell us a little about yourself and the communities you work with, and we will reply by email.</p>
+        </div>
+        <form id="chapter-form" class="boxed" novalidate>
+          <div class="field"><label for="c-name">Name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-country">Country</label>
+            <input id="c-country" name="country" type="text" autocomplete="country-name" required></div>
+          <div class="field"><label for="c-org">Organisation (if any)</label>
+            <input id="c-org" name="organisation" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="c-msg">About you and your community</label>
+            <textarea id="c-msg" name="message" required></textarea></div>
+          <button class="send" type="submit">Send</button>
+          <p class="privacy-line">We will use your details only to respond to your enquiry. We do not share them with anyone else.</p>
+          <p class="form-note">Thank you. Your email application should now open with your message ready to send to info@hofac.org. If it does not, please email us directly.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= ONE CHAPTER (built from content/chapters.js) ======================= -->
+<main id="chapter" class="page">
+  <div id="chapter-root"></div>
+</main>
+
+<!-- ======================= NEWS ======================= -->
+<main id="news" class="page">
+  <section class="page-hero">
+    <div class="wrap head-split">
+      <div>
+        <p class="tag">HOFAC Global</p>
+        <h1>News</h1>
+      </div>
+      <div class="page-lede">
+        <p class="lede">Announcements, newsletters and writing from HOFAC and its chapters.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <nav class="news-tabs" id="news-tabs" aria-label="News sections"></nav>
+      <!-- built from content/news.js -->
+      <div id="news-root"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= ONE ANNOUNCEMENT OR BLOG POST ======================= -->
+<main id="post" class="page">
+  <div id="post-root"></div>
+</main>
+
 <!-- ======================= PRIVACY ======================= -->
 <main id="privacy" class="page">
   <section class="page-hero band-blue"><div class="wrap"><h1>Privacy</h1></div></section>
@@ -1678,12 +1972,12 @@
     <div class="wrap"><div class="prose">
       <p>The House of All Faiths &amp; Communities (HOFAC) respects your privacy.</p>
       <p>If you contact us through this website or by email, we will use the details you provide only to respond to your enquiry and to correspond with you about the matter you raise. We do not sell your details or pass them to any other organisation for its own use, and we do not use them for marketing.</p>
-      <p>The contact form on this website does not send anything to us itself. It opens your own email application with your message ready to send, so nothing reaches us until you choose to send that email.</p>
+      <p>The contact form and the chapter enquiry form on this website do not send anything to us themselves. Each opens your own email application with your message ready to send, so nothing reaches us until you choose to send that email.</p>
       <p>The application form on the Apply page is provided by Tally, a third-party form service. What you enter there is stored by Tally on our behalf, and we use it only to consider your application and to correspond with you about it.</p>
       <p>This website is delivered by Cloudflare and loads its typeface from Google Fonts. As with any website, those services receive your IP address and basic information about your browser when a page loads.</p>
       <p>If you ask to be notified about HOFAC events, we will keep your name and email address for that purpose only, and we will remove them if you ask us to.</p>
       <p>To ask about the information we hold about you, or to ask us to remove it, email <a href="mailto:info@hofac.org">info@hofac.org</a>.</p>
-      <p>HOFAC is a Scottish Charitable Incorporated Organisation, charity number SC055598.</p>
+      <p>This website is operated by The House of All Faiths &amp; Communities, a Scottish Charitable Incorporated Organisation, charity number SC055598.</p>
     </div></div>
   </section>
 </main>
@@ -1692,37 +1986,43 @@
   <div class="foot-panel">
     <div class="wrap foot">
       <div class="foot-brand">
-        <a href="/" class="brand" data-nav aria-label="Home">
+        <a href="/" class="brand" aria-label="Home">
           <img src="/assets/hofac-main-white.svg" alt="The House of All Faiths &amp; Communities" width="910" height="408">
         </a>
-        <p class="foot-reg">The House of All Faiths &amp; Communities (HOFAC) works throughout the United Kingdom and is a registered Scottish Charitable Incorporated Organisation (SC055598).</p>
+        <p class="foot-reg">The House of All Faiths &amp; Communities (HOFAC) works through national chapters. HOFAC United Kingdom is a registered Scottish Charitable Incorporated Organisation (SC055598). HOFAC United States of America is The House of All Faiths &amp; Communities Foundation, registered in Delaware.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/hofac.global/" target="_blank" rel="noopener" aria-label="HOFAC on Instagram, @hofac.global"><svg aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+          <a href="https://www.youtube.com/@HOFACGLOBAL" target="_blank" rel="noopener" aria-label="HOFAC on YouTube, @HOFACGLOBAL"><svg aria-hidden="true"><use href="#i-youtube"></use></svg></a>
+        </div>
       </div>
       <nav class="foot-nav" aria-label="Footer">
         <div class="foot-col">
           <p class="foot-head">HOFAC</p>
-          <a href="/about" data-nav>About</a>
-          <a href="/founder" data-nav>Founder</a>
-          <a href="/declaration" data-nav>Declaration</a>
+          <a href="/about">About</a>
+          <a href="/founder">Founder</a>
+          <a href="/declaration">Declaration</a>
+          <a href="/trustees">Global Trustees</a>
+          <a href="/house">The House</a>
         </div>
-        <div class="foot-col">
-          <p class="foot-head">The House</p>
-          <a href="/house" data-nav>Overview</a>
-          <a href="/executive" data-nav>Executive Committee</a>
-          <a href="/trustees" data-nav>Trustees</a>
-          <a href="/advisors" data-nav>Advisors</a>
-          <a href="/ambassadors" data-nav>Peace Ambassadors</a>
+        <div class="foot-col" id="foot-chapters">
+          <p class="foot-head">Chapters</p>
+          <!-- one link per chapter is added here from content/chapters.js -->
+          <a href="/chapters/in-formation">In formation</a>
         </div>
         <div class="foot-col">
           <p class="foot-head">Take part</p>
-          <a href="/apply" data-nav>Apply</a>
-          <a href="/contact" data-nav>Contact</a>
-          <a href="/privacy" data-nav>Privacy</a>
+          <a href="/apply">Apply</a>
+          <a href="/news">News</a>
+          <a href="/contact">Contact</a>
+          <a href="/privacy">Privacy</a>
         </div>
         <div class="foot-col foot-contact">
           <p class="foot-head">Contact</p>
           <a href="mailto:info@hofac.org"><svg aria-hidden="true"><use href="#i-mail"></use></svg>info@hofac.org</a>
           <a href="tel:+447999535399"><svg aria-hidden="true"><use href="#i-phone"></use></svg>+44 7999 535399</a>
           <a href="https://wa.me/447999535399" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg>WhatsApp</a>
+          <a href="https://www.instagram.com/hofac.global/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"></use></svg>Instagram</a>
+          <a href="https://www.youtube.com/@HOFACGLOBAL" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-youtube"></use></svg>YouTube</a>
         </div>
       </nav>
     </div>
@@ -1733,177 +2033,408 @@
   </div>
 </footer>
 
+<script src="/content/chapters.js"></script>
+<script src="/content/news.js"></script>
 <script>
-  const pages = ["home","about","founder","declaration","house","executive","trustees","advisors","ambassadors","apply","contact","privacy"];
+  const CHAPTERS = window.HOFAC_CHAPTERS || [];
+  const FORMING = window.HOFAC_FORMING || [];
+  const NEWS = Object.assign({newsletters: [], announcements: [], blog: []}, window.HOFAC_NEWS || {});
+  const SITE = "The House of All Faiths & Communities";
+  const simplePages = ["about","founder","declaration","house","executive","trustees","advisors","ambassadors","apply","contact","privacy"];
+  const newsKinds = {announcements: "Announcements", newsletters: "Newsletters", blog: "Blog"};
+  const kindLabel = {announcements: "Announcement", newsletters: "Newsletter", blog: "Blog"};
+  const posts = [
+    ...NEWS.announcements.map(p => Object.assign({kind: "announcements"}, p)),
+    ...NEWS.blog.map(p => Object.assign({kind: "blog"}, p))
+  ];
+  const allPages = [...document.querySelectorAll("main.page")].map(m => m.id);
+  const $ = id => document.getElementById(id);
+
+  const fmtDate = (d, label) => label || (d ? new Date(d + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"}) : "");
+  const plain = html => { const t = document.createElement("div"); t.innerHTML = html; return t.textContent; };
+  const byDate = (a, b) => (b.date || "").localeCompare(a.date || "");
+
+  // ---- which page an address belongs to ----
+  function resolve(path){
+    if (path === "") return {page: "home"};
+    if (simplePages.includes(path)) return {page: path};
+    const parts = path.split("/");
+    if (parts.length > 2) return null;
+    const [a, b] = parts;
+    if (a === "chapters") {
+      if (!b) return {page: "chapters"};
+      if (b === "in-formation") return {page: "forming"};
+      const chapter = CHAPTERS.find(c => c.slug === b);
+      return chapter ? {page: "chapter", chapter} : null;
+    }
+    if (a === "news") {
+      if (!b) return {page: "news", kind: "all"};
+      if (newsKinds[b]) return {page: "news", kind: b};
+      const post = posts.find(p => p.slug === b);
+      return post ? {page: "post", post} : null;
+    }
+    return null;
+  }
+
+  // ---- chapter cards (home page and Chapters page) ----
+  function chapterLine(c){
+    const e = c.entity || {};
+    return [e.legalName, e.number, e.registeredIn].filter(Boolean).join(" &middot; ");
+  }
+  function chapterCards(el){
+    if (!el) return;
+    el.innerHTML = CHAPTERS.map(c => `
+      <a class="chapter-card" href="/chapters/${c.slug}">
+        <img class="flag" src="${c.flag}" alt="" height="42">
+        <h3>${c.name}</h3>
+        <p>${chapterLine(c)}</p>
+      </a>`).join("") + (FORMING.length ? `
+      <a class="chapter-card is-forming" href="/chapters/in-formation">
+        <span class="flags-row">In formation</span>
+        <h3>Chapters in formation</h3>
+        <p>${FORMING.map(f => f.country).join(", ")}</p>
+      </a>` : "");
+  }
+
+  // ---- one chapter, built from its entry in content/chapters.js ----
+  function profileFor(person){
+    if (person.ref) {
+      const src = document.querySelector(`.profile[data-person="${person.ref}"]`);
+      if (!src) return null;
+      const copy = src.cloneNode(true);
+      copy.removeAttribute("data-person");
+      if (person.role) copy.querySelector(".role").textContent = person.role;
+      return copy;
+    }
+    const div = document.createElement("div");
+    div.className = "profile" + (person.photo ? "" : " no-photo");
+    div.innerHTML = (person.photo ? `<div class="shot"><img src="${person.photo}" alt="${person.name}" width="700" height="700"></div>` : "") +
+      `<div><p class="name">${person.name}</p><p class="role">${person.role || ""}</p>` +
+      (person.offices ? `<p class="offices">${person.offices}</p>` : "") +
+      `<div class="bio">${(person.bio || []).map(p => `<p>${p}</p>`).join("")}</div></div>`;
+    return div;
+  }
+  function block(title, inner){
+    return `<section class="sec-tight"><div class="wrap head-split"><div><h2>${title}</h2></div><div class="prose">${inner}</div></div></section>`;
+  }
+  function renderChapter(c){
+    const e = c.entity || {};
+    const rows = [["Legal name", e.legalName], ["Legal form", e.form], ["Registration number", e.number],
+                  ["Registered in", e.registeredIn], ["Regulator", e.registeredWith], ["Registered", e.registeredOn]]
+                 .filter(r => r[1]);
+    const intro = (c.intro && c.intro.length) ? c.intro.map((p, i) => i ? `<p>${p}</p>` : `<p class="lede">${p}</p>`).join("")
+                : `<p class="lede">Details of ${c.name} will be published here shortly.</p>`;
+    let html = `
+      <section class="page-hero chapter-hero"><div class="wrap head-split">
+        <div><img class="flag" src="${c.flag}" alt="Flag of ${c.country}" height="72"><p class="tag">HOFAC Chapter</p><h1>${c.name}</h1></div>
+        <div class="page-lede">${intro}</div>
+      </div></section>`;
+
+    if (c.events && c.events.length) {
+      c.events.forEach((ev, i) => {
+        html += `<section${i ? ' class="sec-tight"' : ""}><div class="wrap">
+          <div class="head-split">
+            <div><p class="tag">${ev.date || "Recent event"}</p><h2>${ev.title}</h2></div>
+            <div class="prose">${ev.place ? `<p class="event-place">${ev.place}</p>` : ""}${ev.text ? `<p>${ev.text}</p>` : ""}
+              ${ev.video ? `<a class="btn" href="${ev.video}" target="_blank" rel="noopener">Watch on YouTube</a>` : ""}</div>
+          </div>
+          <div class="moments">${(ev.photos || []).map(ph => `<img${ph.wide ? ' class="wide"' : ""} src="${ph.src}" alt="${ph.alt || ""}" width="${ph.w || ""}" height="${ph.h || ""}" loading="lazy">`).join("")}</div>
+        </div></section>`;
+      });
+    } else {
+      html += `<section><div class="wrap head-split"><div><h2>Recent events</h2></div><div class="prose"><p class="pending">Photographs from recent events will be added soon.</p></div></div></section>`;
+    }
+
+    html += block("Directors and <em>board</em>", (c.board && c.board.length) ? "" : `<p class="pending">The board of ${c.name} will be listed here shortly.</p>`)
+              .replace('<div class="prose"></div></div></section>', '</div><div class="wrap" style="margin-top:2.8rem"><div class="roster" id="chapter-roster"></div></div></section>');
+
+    html += block("Registered <em>entity</em>",
+      (rows.length ? `<dl class="entity">${rows.map(r => `<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join("")}</dl>` : "") +
+      (rows.length < 3 ? `<p class="pending" style="margin-top:1.2rem">Full registration details will be published shortly.</p>` : "") +
+      (e.link ? `<a class="btn" href="${e.link}" target="_blank" rel="noopener">View the public register entry</a>` : "") +
+      ((c.involved && c.involved.length) ? `<h3 class="subhead">Who is involved</h3><ul class="involved">${c.involved.map(x => `<li>${x}</li>`).join("")}</ul>` : ""));
+
+    const others = CHAPTERS.filter(o => o !== c);
+    html += block(c.email ? "Contact and <em>other chapters</em>" : "Other <em>chapters</em>",
+      (c.email ? `<p>To contact ${c.name}, email <a href="mailto:${c.email}">${c.email}</a>.</p>` : "") +
+      `<div class="chapter-others">${others.map(o => `<a href="/chapters/${o.slug}"><img class="flag" src="${o.flag}" alt="" height="16">${o.name}</a>`).join("")}<a href="/chapters/in-formation">Chapters in formation</a></div>`);
+
+    $("chapter-root").innerHTML = html;
+    const roster = $("chapter-roster");
+    if (roster) {
+      (c.board || []).map(profileFor).filter(Boolean).forEach(p => roster.append(p));
+      buildRoster(roster);
+    }
+  }
+
+  // ---- news ----
+  function newsItem(item, kind){
+    const date = fmtDate(item.date, item.dateLabel);
+    let title, actions = "";
+    if (kind === "newsletters") {
+      const read = item.web || item.file;
+      title = `<a href="${read}" target="_blank" rel="noopener">${item.title}</a>`;
+      actions = `<a class="pill" href="${read}" target="_blank" rel="noopener">Read online</a>` +
+                (item.file ? `<a class="pill" href="${item.file}" download>Download PDF</a>` : "");
+    } else {
+      title = `<a href="/news/${item.slug}">${item.title}</a>`;
+      actions = `<a class="pill" href="/news/${item.slug}">Read</a>`;
+    }
+    return `<article class="news-item">
+      <div class="news-meta"><span class="kind">${kindLabel[kind]}</span><time datetime="${item.date || ""}">${date}</time></div>
+      <div><h3>${title}</h3>${item.summary ? `<p>${item.summary}</p>` : ""}</div>
+      <div class="news-actions">${actions}</div>
+    </article>`;
+  }
+  const emptyNote = {
+    announcements: "There are no announcements yet.",
+    newsletters: "Past newsletters will be published here, to read online or download.",
+    blog: "There are no posts yet."
+  };
+  function newsGroup(kind, withHeading){
+    const items = [...NEWS[kind]].sort(byDate);
+    return `<div class="news-group">${withHeading ? `<h2>${newsKinds[kind]}</h2>` : ""}
+      <div class="news-list">${items.length ? items.map(i => newsItem(i, kind)).join("") : `<p class="empty-note">${emptyNote[kind]}</p>`}</div></div>`;
+  }
+  function renderNews(kind){
+    const kinds = Object.keys(newsKinds).filter(k => k !== "blog" || NEWS.blog.length || kind === "blog");
+    $("news-tabs").innerHTML = [["all", "All", "/news"], ...kinds.map(k => [k, newsKinds[k], "/news/" + k])]
+      .map(([k, label, href]) => `<a href="${href}"${k === kind ? ' aria-current="page"' : ""}>${label}</a>`).join("");
+    $("news-root").innerHTML = kind === "all" ? kinds.map(k => newsGroup(k, true)).join("") : newsGroup(kind, false);
+  }
+  function latestNews(el){
+    if (!el) return;
+    const all = Object.keys(newsKinds).flatMap(k => NEWS[k].map(i => [i, k])).sort((a, b) => byDate(a[0], b[0])).slice(0, 3);
+    el.innerHTML = all.map(([i, k]) => newsItem(i, k)).join("");
+  }
+  function renderPost(p){
+    $("post-root").innerHTML = `
+      <section class="page-hero post-hero"><div class="wrap">
+        <p class="tag">${kindLabel[p.kind]}</p><h1>${p.title}</h1>
+        <p class="post-date">${fmtDate(p.date, p.dateLabel)}${p.author ? " &middot; " + p.author : ""}</p>
+      </div></section>
+      <section><div class="wrap">
+        ${p.image ? `<img class="banner post-image" src="${p.image}" alt="${p.imageAlt || ""}">` : ""}
+        <div class="post-body">${(p.body || []).map(x => `<p>${x}</p>`).join("")}</div>
+        <a class="btn post-back" href="/news/${p.kind}">All ${newsKinds[p.kind].toLowerCase()}</a>
+      </div></section>`;
+  }
+
+  // ---- router ----
   // Old links used #/page addresses; move them to the clean /page address.
   if (location.hash.startsWith("#/")) {
     const [oldPath, oldQuery] = location.hash.slice(2).split("?");
     history.replaceState(null, "", "/" + oldPath + (oldQuery ? "?" + oldQuery : ""));
   }
-  const currentPath = () => location.pathname.replace(/^\/+|\/+$/g, "");
+  const trim = p => p.replace(/^\/+|\/+$/g, "");
+  const currentPath = () => trim(location.pathname);
   function route(){
     const path = currentPath();
-    const query = location.search.slice(1);
-    const target = pages.includes(path) ? path : "home";
+    const found = resolve(path);
+    const r = found || {page: "home"};
+    const shown = found ? path : "";
+    if (r.page === "chapter") renderChapter(r.chapter);
+    if (r.page === "news") renderNews(r.kind);
+    if (r.page === "post") renderPost(r.post);
+    allPages.forEach(p => $(p).classList.toggle("active", p === r.page));
+
     const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.href = "https://hofac.org/" + (target === "home" ? "" : target);
-    pages.forEach(p=>document.getElementById(p).classList.toggle("active", p===target));
-    document.querySelectorAll("[data-page-link]").forEach(a=>{
-      if(a.dataset.pageLink===target) a.setAttribute("aria-current","page");
-      else a.removeAttribute("aria-current");
+    if (canonical) canonical.href = "https://hofac.org/" + shown;
+    const h1 = document.querySelector(`#${r.page} h1`);
+    document.title = r.page === "home" || !h1 ? SITE : h1.textContent.replace(/\s+/g, " ").trim() + " | HOFAC";
+
+    document.querySelectorAll("nav.menu a, .foot-nav a").forEach(a => {
+      const own = a.getAttribute("href").startsWith("/") && trim(a.getAttribute("href")) === shown;
+      if (own) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
-    if(target==="contact" && query){
-      const about = new URLSearchParams(query).get("about");
-      const sel = document.getElementById("f-about");
-      if(about && sel && [...sel.options].some(o=>o.value===about)) sel.value = about;
+    document.querySelectorAll(".has-sub").forEach(hs => {
+      const section = hs.dataset.section;
+      hs.classList.toggle("active", !!hs.querySelector('a[aria-current="page"]') || (!!section && shown.split("/")[0] === section));
+    });
+
+    if (r.page === "contact" && location.search) {
+      const about = new URLSearchParams(location.search).get("about");
+      const sel = $("f-about");
+      if (about && sel && [...sel.options].some(o => o.value === about)) sel.value = about;
     }
-    if(target==="apply" && window.Tally) window.Tally.loadEmbeds();
-    window.scrollTo(0,0);
+    if (r.page === "apply" && window.Tally) window.Tally.loadEmbeds();
+    const anchor = location.hash.length > 1 && !location.hash.startsWith("#/") && document.getElementById(location.hash.slice(1));
+    if (anchor) anchor.scrollIntoView(); else window.scrollTo(0, 0);
     window.dispatchEvent(new Event("routechange"));
   }
   // Internal links change the page without a reload.
   document.addEventListener("click", e => {
     const a = e.target.closest("a[href^='/']");
-    if (!a || a.target || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (!a || a.target || a.hasAttribute("download") || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const url = new URL(a.href, location.href);
-    const path = url.pathname.replace(/^\/+|\/+$/g, "");
-    if (url.origin !== location.origin || (path && !pages.includes(path))) return;
+    if (url.origin !== location.origin || !resolve(trim(url.pathname))) return;
     e.preventDefault();
-    if (url.pathname + url.search !== location.pathname + location.search) history.pushState(null, "", url.pathname + url.search);
+    const next = url.pathname + url.search + url.hash;
+    if (next !== location.pathname + location.search + location.hash) history.pushState(null, "", next);
     route();
   });
   window.addEventListener("popstate", route);
-  route();
 
-  document.getElementById("contact-form").addEventListener("submit", function(e){
-    e.preventDefault();
-    const f = e.target;
-    if(!f.reportValidity()) return;
-    const aboutText = f.about.options[f.about.selectedIndex].text;
-    const subject = encodeURIComponent("Website enquiry: " + aboutText);
-    const body = encodeURIComponent(
-      "Name: " + f.name.value + "\n" +
-      "Organisation: " + (f.organisation.value || "-") + "\n" +
-      "Email: " + f.email.value + "\n" +
-      "Regarding: " + aboutText + "\n\n" + f.message.value);
-    window.location.href = "mailto:info@hofac.org?subject=" + subject + "&body=" + body;
-    document.getElementById("form-note").style.display = "block";
-  });
+  // ---- forms: both open the visitor's own email application ----
+  function mailForm(form, subject, lines){
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      const body = encodeURIComponent(lines(form));
+      window.location.href = "mailto:info@hofac.org?subject=" + encodeURIComponent(subject(form)) + "&body=" + body;
+      form.querySelector(".form-note").style.display = "block";
+    });
+  }
+  mailForm($("contact-form"),
+    f => "Website enquiry: " + f.about.options[f.about.selectedIndex].text,
+    f => "Name: " + f.name.value + "\nOrganisation: " + (f.organisation.value || "-") + "\nEmail: " + f.email.value +
+         "\nRegarding: " + f.about.options[f.about.selectedIndex].text + "\n\n" + f.message.value);
+  mailForm($("chapter-form"),
+    f => "Starting a HOFAC chapter in " + f.country.value,
+    f => "Name: " + f.name.value + "\nEmail: " + f.email.value + "\nCountry: " + f.country.value +
+         "\nOrganisation: " + (f.organisation.value || "-") + "\n\n" + f.message.value);
 
-  // ---- navigation: mobile panel and The House submenu ----
-  const menu = document.getElementById("main-menu");
+  // ---- lists built from the content files ----
+  const chaptersSub = $("chapters-sub");
+  chaptersSub.querySelector(".sub-extra").before(...CHAPTERS.map(c => {
+    const a = document.createElement("a"); a.href = "/chapters/" + c.slug; a.innerHTML = c.name; return a;
+  }));
+  const footChapters = $("foot-chapters");
+  footChapters.querySelector("a").before(...CHAPTERS.map(c => {
+    const a = document.createElement("a"); a.href = "/chapters/" + c.slug; a.textContent = c.country; return a;
+  }));
+  if (!NEWS.blog.length) document.querySelectorAll('[data-needs="blog"]').forEach(a => a.remove());
+  chapterCards($("home-chapters"));
+  chapterCards($("chapter-cards"));
+  latestNews($("home-news"));
+  $("forming-list").innerHTML = FORMING.map(f => `<li><span class="fl-name">${f.country}</span><span class="fl-status">Chapter in formation</span>${f.note ? `<span class="fl-note">${f.note}</span>` : ""}</li>`).join("");
+  if (FORMING.length) {
+    const names = FORMING.map(f => f.country);
+    $("forming-summary").textContent = "Chapters are currently being formed in these countries: " + (names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names.at(-1) : names[0]) + ".";
+  }
+
+  // ---- navigation: mobile panel and submenus ----
+  const menu = $("main-menu");
   const menuBtn = document.querySelector(".menu-toggle");
-  const subBtn = document.querySelector(".sub-toggle");
-
+  const subs = [...document.querySelectorAll(".has-sub")];
   const isMobileNav = () => getComputedStyle(menuBtn).display !== "none";
   const setMenu = open => { menu.classList.toggle("open", open);
                             menuBtn.setAttribute("aria-expanded", open ? "true" : "false"); };
-  const setSub  = open => subBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  const setSub = (hs, open) => hs.querySelector(".sub-toggle").setAttribute("aria-expanded", open ? "true" : "false");
+  const closeSubs = except => subs.forEach(hs => { if (hs !== except) setSub(hs, false); });
 
   menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
-  subBtn.addEventListener("click", e => { e.stopPropagation();
-                            setSub(subBtn.getAttribute("aria-expanded") !== "true"); });
-
-  // desktop: open the submenu on hover, close it when the pointer leaves
-  const hasSub = document.querySelector(".has-sub");
-  let closeTimer = null;
-  const cancelClose = () => { if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; } };
-  hasSub.addEventListener("mouseenter", () => { cancelClose(); if (!isMobileNav()) setSub(true); });
-  hasSub.addEventListener("mouseleave", () => {
-    if (isMobileNav()) return;
-    cancelClose();
-    closeTimer = setTimeout(() => setSub(false), 280);   // forgiving on the way to the panel
+  subs.forEach(hs => {
+    const btn = hs.querySelector(".sub-toggle");
+    let closeTimer = null;
+    const cancelClose = () => { if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; } };
+    btn.addEventListener("click", e => { e.stopPropagation();
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      if (!isMobileNav()) closeSubs(hs);
+      setSub(hs, open); });
+    // desktop: open on hover, close when the pointer leaves
+    hs.addEventListener("mouseenter", () => { cancelClose(); if (!isMobileNav()) { closeSubs(hs); setSub(hs, true); } });
+    hs.addEventListener("mouseleave", () => {
+      if (isMobileNav()) return;
+      cancelClose();
+      closeTimer = setTimeout(() => setSub(hs, false), 280);   // forgiving on the way to the panel
+    });
   });
-  document.addEventListener("click", e => { if (!hasSub.contains(e.target)) setSub(false); });
+  document.addEventListener("click", e => subs.forEach(hs => { if (!hs.contains(e.target)) setSub(hs, false); }));
   document.addEventListener("keydown", e => {
-    if (e.key === "Escape") { setSub(false); if (isMobileNav()) setMenu(false); }
+    if (e.key === "Escape") { closeSubs(); if (isMobileNav()) setMenu(false); }
+  });
+  // choosing a destination closes the panel
+  menu.addEventListener("click", e => {
+    if (e.target.closest("a")) { closeSubs(); if (isMobileNav()) setMenu(false); }
   });
 
-  // choosing a destination closes the panel
-  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
-    setSub(false); if (isMobileNav()) setMenu(false);
-  }));
-
-  // people pages: a grid of portrait cards built from the profiles in the page;
+  // ---- people: a grid of portrait cards built from the profiles in a roster;
   // a card opens that person's full profile in a panel. Every person is
-  // written once, in their .profile block.
+  // written once, in their .profile block; other rosters copy it by id
+  // (data-refs on a roster, or { ref } in content/chapters.js).
+  let dialog = null, dialogBody = null;
   if (typeof HTMLDialogElement === "function") {
-    const dialog = document.createElement("dialog");
+    dialog = document.createElement("dialog");
     dialog.className = "person-dialog";
     const closeBtn = document.createElement("button");
     closeBtn.type = "button";
     closeBtn.className = "dialog-close";
     closeBtn.setAttribute("aria-label", "Close");
-    closeBtn.textContent = "\u00d7";
-    const dialogBody = document.createElement("div");
+    closeBtn.textContent = "×";
+    dialogBody = document.createElement("div");
     dialogBody.className = "dialog-body";
     dialog.append(closeBtn, dialogBody);
     document.body.append(dialog);
     closeBtn.addEventListener("click", () => dialog.close());
     dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });   // the backdrop
     window.addEventListener("routechange", () => { if (dialog.open) dialog.close(); });
-
-    document.querySelectorAll(".roster").forEach(roster => {
-      const profiles = [...roster.querySelectorAll(".profile")];
-      if (!profiles.length) return;
-      const grid = document.createElement("div");
-      grid.className = "people-grid";
-      // up to four sit in one row; larger groups run four across when that
-      // divides evenly and three across otherwise
-      const count = profiles.length;
-      grid.style.setProperty("--cols", count <= 4 ? count : (count % 4 === 0 ? 4 : 3));
-      profiles.forEach(profile => {
-        const img = profile.querySelector(".shot img");
-        const name = profile.querySelector(".name");
-        const role = profile.querySelector(".role");
-        if (!img || !name) return;
-        const card = document.createElement("button");
-        card.type = "button";
-        card.className = "person-card";
-        const pic = document.createElement("span");
-        pic.className = "pic";
+  }
+  function buildRoster(roster){
+    if (!dialog) return;
+    const profiles = [...roster.querySelectorAll(".profile")];
+    if (!profiles.length) return;
+    const grid = document.createElement("div");
+    grid.className = "people-grid";
+    // up to four sit in one row; larger groups run four across when that
+    // divides evenly and three across otherwise
+    const count = profiles.length;
+    grid.style.setProperty("--cols", count <= 4 ? count : (count % 4 === 0 ? 4 : 3));
+    profiles.forEach(profile => {
+      const img = profile.querySelector(".shot img");
+      const name = profile.querySelector(".name");
+      const role = profile.querySelector(".role");
+      if (!name) return;
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "person-card";
+      const pic = document.createElement("span");
+      pic.className = "pic";
+      if (img) {
         const photo = document.createElement("img");
         photo.src = img.getAttribute("src");
         photo.alt = "";
         photo.width = img.getAttribute("width");
         photo.height = img.getAttribute("height");
         pic.append(photo);
-        const meta = document.createElement("span");
-        meta.className = "meta";
-        const text = document.createElement("span");
-        const r = document.createElement("span");
-        r.className = "r";
-        r.textContent = role ? role.textContent : "";
-        const n = document.createElement("span");
-        n.className = "n";
-        n.textContent = name.textContent;
-        text.append(r, n);
-        const more = document.createElement("span");
-        more.className = "more";
-        more.setAttribute("aria-hidden", "true");
-        more.textContent = "\u2193";
-        meta.append(text, more);
-        card.append(pic, meta);
-        card.addEventListener("click", () => {
-          dialogBody.replaceChildren(profile.cloneNode(true));
-          dialog.showModal();
-          dialogBody.scrollTop = 0;
-        });
-        grid.append(card);
+      } else {
+        const initials = document.createElement("span");
+        initials.className = "initials";
+        initials.setAttribute("aria-hidden", "true");
+        initials.textContent = name.textContent.split(/\s+/).filter(w => /^[A-Z]/.test(w)).map(w => w[0]).slice(0, 2).join("");
+        pic.append(initials);
+      }
+      const meta = document.createElement("span");
+      meta.className = "meta";
+      const text = document.createElement("span");
+      const r = document.createElement("span");
+      r.className = "r";
+      r.textContent = role ? role.textContent : "";
+      const n = document.createElement("span");
+      n.className = "n";
+      n.textContent = name.textContent;
+      text.append(r, n);
+      const more = document.createElement("span");
+      more.className = "more";
+      more.setAttribute("aria-hidden", "true");
+      more.textContent = "↓";
+      meta.append(text, more);
+      card.append(pic, meta);
+      card.addEventListener("click", () => {
+        dialogBody.replaceChildren(profile.cloneNode(true));
+        dialog.showModal();
+        dialogBody.scrollTop = 0;
       });
-      roster.before(grid);
-      roster.classList.add("is-source");
+      grid.append(card);
     });
+    roster.before(grid);
+    roster.classList.add("is-source");
   }
+  document.querySelectorAll(".roster[data-refs]").forEach(roster =>
+    roster.dataset.refs.split(/\s+/).map(ref => profileFor({ref})).filter(Boolean).forEach(p => roster.append(p)));
+  document.querySelectorAll(".roster").forEach(buildRoster);
 
-  // the submenu parent stays marked while any of its pages is open
-  const housePages = ["house","about","executive","trustees","advisors","ambassadors"];
-  const markHouse = () => {
-    const path = currentPath();
-    hasSub.classList.toggle("active", housePages.includes(path));
-  };
-  window.addEventListener("routechange", markHouse);
-  markHouse();
+  route();
 </script>
 
 <script src="https://tally.so/widgets/embed.js" defer></script>
