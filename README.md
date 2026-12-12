@@ -63,6 +63,12 @@ Typeface: Public Sans (Google Fonts).
 Cloudflare Workers static assets, configured in `wrangler.jsonc`. There is no
 build step: the repository root is uploaded as the site.
 
+Workers Builds deploys it from GitHub. A push to `main` goes live on
+hofac.org; a push to any other branch only uploads a preview version. The
+build settings in Cloudflare are: build command empty, deploy command
+`npx wrangler deploy`, non-production deploy command
+`npx wrangler versions upload`, root directory `/`.
+
 Because the root is the site, every file in it is public unless it is listed
 in `.assetsignore`. That file keeps `.git`, this README and the Wrangler
 config off the live site. Add any new non-public file to it.
