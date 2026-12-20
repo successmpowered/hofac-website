@@ -670,8 +670,14 @@
   @media(max-width:560px){ .moments{grid-auto-rows:62vw;gap:.7rem;margin-top:2.2rem} .moments img{border-radius:16px} .moments .wide{grid-row:span 1} .banner.lead-in{margin-bottom:2.4rem} }
   /* ---------- global: chapters, news, social links ---------- */
   .trio.four{grid-template-columns:repeat(4,1fr)}
-  .mandate-list{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1.6rem}
-  .mandate-list li{font-size:1.15rem}
+  .mandate-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 3.2rem;
+                margin-top:3.2rem;border-top:1px solid var(--line);padding-top:2rem}
+  .mandate-list .n{display:block;font-size:1.35rem;font-weight:300;color:var(--muted);opacity:.7;margin-bottom:.4rem}
+  .mandate-list h3{font-size:1.25rem;font-style:italic;font-weight:400;color:var(--blue);margin:0 0 .6rem}
+  .mandate-list p{margin:0}
+  .mandate-close{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line);text-align:center;
+                 font-size:clamp(1.2rem,2.2vw,1.6rem);font-weight:300;color:var(--blue)}
+  @media(max-width:820px){ .mandate-list{grid-template-columns:minmax(0,1fr);gap:1.8rem} }
   .objectives-home{margin-top:3.2rem}
   .head-split + .people-grid,.head-split + .news-list,.head-split + .chapter-cards{margin-top:3.2rem}
 
@@ -999,16 +1005,20 @@
           <h2>The global <em>mandate</em></h2>
         </div>
         <div class="prose">
-          <!-- interim wording, to be replaced with the agreed global mandate text -->
-          <p>The global team keeps every chapter aligned on its objectives, its governance, its brand and its standards, so that HOFAC means the same thing in every country where it works.</p>
+          <p>Every HOFAC organisation is legally independent in its own country, and all of them belong to one family. Whoever founds HOFAC in a new country, the result must be recognisably the same House: the same purpose, the same Declaration and the same commitments. The global team holds that standard. It also runs shared services, so that country teams can focus on people and programmes.</p>
         </div>
       </div>
-      <ol class="trio four mandate-list" aria-label="What the global team keeps aligned">
-        <li><span class="n" aria-hidden="true">01.</span>Objectives</li>
-        <li><span class="n" aria-hidden="true">02.</span>Governance</li>
-        <li><span class="n" aria-hidden="true">03.</span>Brand</li>
-        <li><span class="n" aria-hidden="true">04.</span>Standards</li>
+      <ol class="mandate-list" aria-label="The global mandate">
+        <li><span class="n" aria-hidden="true">01.</span><h3>Objectives</h3>
+          <p>Every chapter has the same two charitable purposes as the founding charity: harmony between faiths and communities, and arts, culture and heritage. A chapter changes the wording only where its country&rsquo;s law requires it. Only a chapter&rsquo;s board can change its objects, and only with HOFAC Global&rsquo;s written consent.</p></li>
+        <li><span class="n" aria-hidden="true">02.</span><h3>Governance</h3>
+          <p>Each chapter is led by respected people of its own country. Our Founder, Mohanji, and the Global CEO sit on every board, so the network stays united in purpose. Every chapter adopts the HOFAC Declaration unaltered, along with the same charters and policies. No chapter takes part in party politics.</p></li>
+        <li><span class="n" aria-hidden="true">03.</span><h3>Brand</h3>
+          <p>One name, one identity. Chapters use the HOFAC name under a written licence from HOFAC Global. The website, technology and social media are run centrally, so every country appears as part of one global presence.</p></li>
+        <li><span class="n" aria-hidden="true">04.</span><h3>Standards</h3>
+          <p>Every chapter registers and gets every permission the law requires before it raises any money. Each bank account has at least two signatories. Accounts are prepared and audited as local law requires and shared with HOFAC Global every year. Each chapter reports on its progress every quarter and publishes an annual report against its first-year objectives.</p></li>
       </ol>
+      <p class="mandate-close">Independent in law. <em>One House in purpose.</em></p>
     </div>
   </section>
 
