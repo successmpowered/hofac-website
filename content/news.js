@@ -26,7 +26,7 @@ window.HOFAC_NEWS = {
   newsletters: [
     { date: "2026-11-17", dateLabel: "November 2026", chapter: "united-states",
       title: "HOFAC United States newsletter, November 2026",
-      summary: "HOFAC United States is established in New York and registered as The House of All Faiths &amp; Communities Foundation in Delaware.",
+      summary: "HOFAC United States is established in New York. The House of All Faiths &amp; Communities Foundation was formed on 17 November 2026 in Delaware (State File No. 10843904), and its application for 501(c)(3) charitable status is under way. Paul Clark is CEO of HOFAC United States.",
       file: "/assets/newsletters/hofac-us-newsletter-2026-11.pdf" },
     { date: "2026-11-01", dateLabel: "November 2026", chapter: "united-kingdom",
       title: "The Inaugural HOFAC Report: the launch in London",
