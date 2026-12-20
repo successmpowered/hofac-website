@@ -7,7 +7,8 @@
        { date: "2026-12-01", title: "December 2026",
          summary: "One or two sentences on what is inside.",
          file: "/assets/newsletters/hofac-newsletter-2026-12.pdf",
-         web: "" }   // optional: link to the online (email) version
+         web: "",    // optional: link to the online (email) version
+         chapter: "united-kingdom" }   // optional: also list it on that chapter's page
      "Read online" opens the web version if there is one, otherwise the PDF.
 
    ANNOUNCEMENTS and BLOG POSTS
@@ -23,6 +24,14 @@
 
 window.HOFAC_NEWS = {
   newsletters: [
+    { date: "2026-11-17", dateLabel: "November 2026", chapter: "united-states",
+      title: "HOFAC United States newsletter, November 2026",
+      summary: "HOFAC United States is established in New York and registered as The House of All Faiths &amp; Communities Foundation in Delaware.",
+      file: "/assets/newsletters/hofac-us-newsletter-2026-11.pdf" },
+    { date: "2026-11-01", dateLabel: "November 2026", chapter: "united-kingdom",
+      title: "The Inaugural HOFAC Report: the launch in London",
+      summary: "A record of the launch on 1 November 2026 at St Ethelburga&rsquo;s: what was said, by whom, and what was committed.",
+      file: "/assets/newsletters/hofac-uk-inaugural-report-2026-11.pdf" }
   ],
 
   announcements: [

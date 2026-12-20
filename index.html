@@ -2152,6 +2152,13 @@
       html += `<section><div class="wrap head-split"><div><h2>Recent events</h2></div><div class="prose"><p class="pending">Photographs from recent events will be added soon.</p></div></div></section>`;
     }
 
+    const letters = NEWS.newsletters.filter(n => n.chapter === c.slug);
+    if (letters.length) {
+      html += `<section class="sec-tight"><div class="wrap"><div class="head-split"><div><h2>Newsletters and <em>reports</em></h2></div>
+        <div class="prose"><p>Read online or download as PDF. All newsletters are in the <a href="/news/newsletters">news archive</a>.</p></div></div>
+        <div class="news-list">${letters.map(n => newsItem(n, "newsletters")).join("")}</div></div></section>`;
+    }
+
     html += block("Directors and <em>board</em>", (c.board && c.board.length) ? "" : `<p class="pending">The board of ${c.name} will be listed here shortly.</p>`)
               .replace('<div class="prose"></div></div></section>', '</div><div class="wrap" style="margin-top:2.8rem"><div class="roster" id="chapter-roster"></div></div></section>');
 
