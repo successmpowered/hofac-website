@@ -26,36 +26,6 @@
 
 window.HOFAC_CHAPTERS = [
   {
-    slug: "united-states",
-    name: "HOFAC United States of America",
-    country: "United States of America",
-    flag: "/assets/flags/us.svg",
-    status: "registered",
-    intro: [
-      "HOFAC in the United States is The House of All Faiths &amp; Communities Foundation, registered in the State of Delaware."
-    ],
-    email: "",
-    events: [
-      // New York event: add title, date, place, text and photographs here.
-      // { title: "", date: "", place: "New York", text: "", video: "",
-      //   photos: [ { src: "/assets/hofac-ny-01.jpg", alt: "", w: 1600, h: 1066, wide: true } ] }
-    ],
-    board: [
-      // { name: "", role: "Director", photo: "/assets/....jpg", offices: "", bio: ["", ""] }
-    ],
-    entity: {
-      legalName: "The House of All Faiths &amp; Communities Foundation",
-      form: "",
-      number: "",
-      registeredIn: "State of Delaware, United States",
-      registeredWith: "",
-      registeredOn: "",
-      link: ""
-    },
-    involved: []
-  },
-
-  {
     slug: "united-kingdom",
     name: "HOFAC United Kingdom",
     country: "United Kingdom",
@@ -108,6 +78,36 @@ window.HOFAC_CHAPTERS = [
       "Governed by its board of trustees under Scottish charity law.",
       "The practical work is led by the <a href=\"/executive\">Executive Committee</a>."
     ]
+  },
+
+  {
+    slug: "united-states",
+    name: "HOFAC United States of America",
+    country: "United States of America",
+    flag: "/assets/flags/us.svg",
+    status: "registered",
+    intro: [
+      "HOFAC in the United States is The House of All Faiths &amp; Communities Foundation, registered in the State of Delaware."
+    ],
+    email: "",
+    events: [
+      // New York event: add title, date, place, text and photographs here.
+      // { title: "", date: "", place: "New York", text: "", video: "",
+      //   photos: [ { src: "/assets/hofac-ny-01.jpg", alt: "", w: 1600, h: 1066, wide: true } ] }
+    ],
+    board: [
+      // { name: "", role: "Director", photo: "/assets/....jpg", offices: "", bio: ["", ""] }
+    ],
+    entity: {
+      legalName: "The House of All Faiths &amp; Communities Foundation",
+      form: "",
+      number: "",
+      registeredIn: "State of Delaware, United States",
+      registeredWith: "",
+      registeredOn: "",
+      link: ""
+    },
+    involved: []
   },
 
   {
