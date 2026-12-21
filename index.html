@@ -462,6 +462,10 @@
   nav.menu .sub a{display:block;padding:.65rem .9rem;white-space:nowrap;border-bottom:0;border-radius:8px}
   nav.menu .sub a:hover{background:rgba(0,33,105,.05);border-bottom-color:transparent}
   .sub-toggle[aria-expanded="true"] + .sub{display:block}
+  /* a labelled group inside a submenu: a rule above it and a small heading */
+  .sub-group{margin-top:.45rem;padding-top:.45rem;border-top:1px solid var(--line)}
+  .sub-label{margin:0;padding:.55rem .9rem .3rem;font-size:.72rem;font-weight:500;letter-spacing:.12em;
+             text-transform:uppercase;color:var(--muted);white-space:nowrap}
 
   /* ---------- navigation on phones and tablets ---------- */
   @media(max-width:880px){
@@ -814,10 +818,13 @@
           <a href="/founder">Founder</a>
           <a href="/declaration">Declaration</a>
           <a href="/house">The House</a>
-          <a href="/trustees">Global Trustees</a>
-          <a href="/executive">Executive Committee</a>
-          <a href="/advisors">Advisors</a>
-          <a href="/ambassadors">Peace Ambassadors</a>
+          <div class="sub-group" role="group" aria-labelledby="about-global-label">
+            <p class="sub-label" id="about-global-label">Global Office</p>
+            <a href="/trustees">Global Trustees</a>
+            <a href="/executive">Executive Committee</a>
+            <a href="/advisors">Advisors</a>
+            <a href="/ambassadors">Peace Ambassadors</a>
+          </div>
         </div>
       </div>
       <div class="has-sub" data-section="chapters">
