@@ -105,7 +105,7 @@ window.HOFAC_CHAPTERS = [
     board: [
       { ref: "christopher-greenwood", role: "Chair" },
       { ref: "vladimir-bozovic", role: "Honorary President" },
-      { name: "Paul Clark", role: "President", offices: "Miris Capital LLC" },
+      { name: "Paul Clark", role: "President", offices: "Miris Capital LLC", photo: "/assets/hofac-paul-clark.jpg" },
       { name: "Santosh Govindaraju", role: "Treasurer", photo: "/assets/hofac-santosh-govindaraju.jpg" },
       { ref: "graham-caldwell", role: "Treasurer" }
     ],
