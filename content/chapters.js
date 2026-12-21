@@ -106,7 +106,7 @@ window.HOFAC_CHAPTERS = [
       { ref: "christopher-greenwood", role: "Chair" },
       { ref: "vladimir-bozovic", role: "Honorary President" },
       { name: "Paul Clark", role: "President", offices: "Miris Capital LLC" },
-      { name: "Santosh Govindaraju", role: "Treasurer" },
+      { name: "Santosh Govindaraju", role: "Treasurer", photo: "/assets/hofac-santosh-govindaraju.jpg" },
       { ref: "graham-caldwell", role: "Treasurer" }
     ],
     entity: {
