@@ -103,7 +103,11 @@ window.HOFAC_CHAPTERS = [
       }
     ],
     board: [
-      // { name: "", role: "Director", photo: "/assets/....jpg", offices: "", bio: ["", ""] }
+      { ref: "christopher-greenwood", role: "Chair" },
+      { ref: "vladimir-bozovic", role: "Honorary President" },
+      { name: "Paul Clark", role: "President", offices: "Miris Capital LLC" },
+      { name: "Santosh Govindaraju", role: "Treasurer" },
+      { ref: "graham-caldwell", role: "Treasurer" }
     ],
     entity: {
       legalName: "The House of All Faiths &amp; Communities Foundation",
