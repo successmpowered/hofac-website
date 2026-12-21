@@ -98,8 +98,7 @@ window.HOFAC_CHAPTERS = [
         text: "Faith, community and civic leaders met in New York to establish the House in the United States, eleven days after the launch in London. The meeting was convened and chaired by His Excellency Ambassador Dr Vladimir Bo&zcaron;ovi&cacute;, Global HOFAC Peace Ambassador, and hosted by Dame Gloria Starr Kins, HOFAC Advisor. Around the table were diplomacy and government, a serving Mayor, finance, business and technology, design, the arts and medicine, with several faith traditions represented. Everyone present was invited to sign the HOFAC Declaration.",
         photos: [
           { src: "/assets/hofac-ny-meeting-table.jpg", alt: "Guests gathered around the table at Dame Gloria Starr Kins&rsquo;s residence in New York", w: 1448, h: 1086, wide: true },
-          { src: "/assets/hofac-ny-meeting-leaders.jpg", alt: "Paul Clark, Ambassador Dr Vladimir Bo&zcaron;ovi&cacute; and Christopher Greenwood standing together in the drawing room", w: 1600, h: 1200 },
-          { src: "/assets/hofac-ny-host.jpg", alt: "Dame Gloria Starr Kins, HOFAC Advisor and host of the meeting", w: 555, h: 514 }
+          { src: "/assets/hofac-ny-meeting-leaders.jpg", alt: "Paul Clark, Ambassador Dr Vladimir Bo&zcaron;ovi&cacute; and Christopher Greenwood standing together in the drawing room", w: 1600, h: 1200, wide: true }
         ]
       }
     ],
